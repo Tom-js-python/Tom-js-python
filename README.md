@@ -23,13 +23,11 @@ The project currently includes:
 
 Future phases will add interactive election visualizations, historical election comparisons, and polling-based seat projections.
 
-➡️ **[Explore Election Insight Canada](https://github.com/Tom-js-python/election-insight-canada)**
-
 ## 🛠️ Technical Skills
 
 * **Languages:** Python, JavaScript, TypeScript, SQL, HTML/CSS, MATLAB
 * **Backend:** FastAPI, Node.js, Express, REST APIs, Pydantic
-* **Frontend:** Vue.js, Tailwind CSS; familiarity with React and Redux
+* **Frontend:** Vue.js, Tailwind CSS, Vitest, Pinia; familiarity with React and Redux
 * **Data & Databases:** PostgreSQL, relational database design, Jupyter Notebook
 * **Testing & Tools:** pytest, Git, GitHub, Linux
 
@@ -42,14 +40,6 @@ Future phases will add interactive election visualizations, historical election 
 My background in physics first introduced me to programming and computational problem-solving, while my work and studies in public administration developed my interest in using data to understand complex social and policy questions.
 
 I'm now focused on bringing those interests together through software development.
-
-## 🌱 Currently Exploring
-
-I'm continuing to deepen my knowledge of backend development, database design, algorithms, and modern full-stack development while building practical projects.
-
-## 🤝 Collaboration
-
-I'm interested in open-source and collaborative projects that use technology to solve meaningful real-world problems.
 
 ## ✍️ Beyond Coding
 
