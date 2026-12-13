@@ -8,7 +8,8 @@ My background spans physics, public administration, and web development, and I'm
 
 ### 🇨🇦 Election Insight Canada
 
-I'm currently building **Election Insight Canada**, a data-driven web application for exploring Canadian federal election results.
+Election Insight Canada — A live web app for exploring Canada’s 2025 federal election results. Filter ridings by party, outcome, and vote margin. Built with Python, FastAPI, PostgreSQL, Vue 3, and TypeScript, with automated API tests in pytest.
+[Try the live app](https://www.electioninsightcanada.ca/) · [Browse the source code](https://github.com/tom-js-python/election-insight-canada)
 
 The project currently includes:
 
@@ -18,7 +19,7 @@ The project currently includes:
 * Analytical SQL for identifying close and swing ridings
 * Structured API response models using **Pydantic**
 * Automated backend testing with **pytest**
-* A **Vue 3 / TypeScript** frontend currently in development
+* A deployed Vue 3 and TypeScript frontend with filtering, sorting, and pagination.
 
 Future phases will add interactive election visualizations, historical election comparisons, and polling-based seat projections.
 
